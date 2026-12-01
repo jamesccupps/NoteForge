@@ -41,6 +41,8 @@
 
 Full history is in [CHANGELOG.md](CHANGELOG.md).
 
+**2.11.1 (security updates):** DOMPurify 3.5.0 and Electron 45.5.0, both with security fixes. If the bundled sanitizer ever failed to load, notes now show as plain text instead of going through a weaker backup cleaner.
+
 **2.11.0 (locks with Windows):** NoteForge locks when Windows locks or the PC sleeps. Right-clicking a misspelled word offers corrections and Add to Dictionary. Typing no longer slows down in a section with hundreds of pages. Electron 45 (Chromium 156).
 
 **2.10.0 (right-to-left writing):** Arabic, Farsi, Hebrew and other right-to-left text lines up on the right, paragraph by paragraph, beside English. New Right to Left / Left to Right toolbar buttons and Ctrl+Right Shift / Ctrl+Left Shift fix a paragraph's or list's direction. The word count works in Chinese, Japanese, Thai and other languages written without spaces. Zoom moved from the toolbar to the View menu and Ctrl+= / Ctrl+- / Ctrl+0.
