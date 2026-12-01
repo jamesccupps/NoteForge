@@ -202,7 +202,7 @@ SCENARIOS.uncImagesBlocked = {
     // Violation events only report the scheme ("file"), so use Chromium's console message
     // ("Refused to load the image '...'" before Chromium ~140, "Loading the image '...' violates" after).
     // (\\. in the template string: a lone \. there is just ".", which in the regex matches any character)
-    const refused = (f) => new RegExp(`the image 'file://127\\.0\\.0\\.1/nf-e2e-share/${f.replace(/\./g, "\\.")}'.*"img-src data:"`);
+    const refused = (f) => new RegExp(`the image 'file://127\\.0\\.0\\.1/nf-e2e-share/${f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}'.*"img-src data:"`);
     c.check("CSP blocks the seeded UNC CSS background", c.consumeConsoleErrors(refused("b.png")).length === 1);
     c.check("CSP blocks a UNC <img> injected directly", c.consumeConsoleErrors(refused("c.png")).length === 1);
     c.check("CSP blocks a UNC CSS background set from script", c.consumeConsoleErrors(refused("d.png")).length === 1);
