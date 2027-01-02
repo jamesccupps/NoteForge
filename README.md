@@ -15,7 +15,7 @@
 - **3-panel layout** — Notebooks → Sections → Pages, just like OneNote
 - **AES-256-GCM encryption** — Master password encrypts all data at rest with scrypt key derivation (N=65536)
 - **Per-notebook locks** — Individual password for sensitive notebooks, with per-notebook brute-force rate limiting
-- **Fully offline** — All fonts, scripts, and dependencies bundled locally. The only network request is an optional update check against GitHub Releases on launch
+- **Works offline** — All fonts, scripts, and dependencies bundled locally. It goes online for two things only, and never sends anything you've written: an update check against GitHub Releases on launch, which you can turn off, and, if Windows has no spelling dictionary for your language, a one-time download of one from Google. The [privacy policy](https://jamesccupps.github.io/NoteForge/privacy/) has the details
 - **Rich text editor** — Bold, italic, headings, lists, tables, code blocks, links, images, checklists. Spellcheck (Windows' own) with corrections on right-click
 - **Right-to-left writing** — Arabic, Farsi, Hebrew and other right-to-left text lines up on the right by itself, paragraph by paragraph, next to English. The Right to Left / Left to Right toolbar buttons (or Ctrl+Right Shift / Ctrl+Left Shift) fix a paragraph's or list's direction, which also moves its bullets, indent and quote bar to that side. Page titles and notebook, section and page names show in their own direction. The menus stay in English
 - **Image auto-downscale** — Pasted photos are automatically resized to 1600px and JPEG-compressed
@@ -231,7 +231,9 @@ To update the bundled DOMPurify: bump the exact `dompurify` version in `package.
 | Portable build | `NoteForge Data` next to the portable exe |
 | Scoop | `~\scoop\persist\noteforge\NoteForge Data` |
 
-Files: `noteforge-data.json` (unencrypted) or `noteforge-data.enc` (encrypted), `window-state.json`, `ratelimit.json`, `noteforge-hint.txt`, `noteforge-config.json`, `noteforge-data.enc.pre-restore.bak` / `noteforge-data.json.pre-restore.bak` (after a restore, for rollback), `noteforge-data.prev-1.enc` to `prev-3.enc` (the encrypted vault at each of the last 3 unlocks). The earlier versions and the encrypted rollback copy open with the password they were made under, so they're removed when the master password changes or encryption is turned off. A `*.tmp` file exists only for the moment a save is being written.
+Files: `noteforge-data.json` (unencrypted) or `noteforge-data.enc` (encrypted), `window-state.json`, `ratelimit.json`, `noteforge-hint.txt`, `noteforge-config.json`, `noteforge-data.enc.pre-restore.bak` / `noteforge-data.json.pre-restore.bak` (after a restore, for rollback), `noteforge-data.prev-1.enc` to `prev-3.enc` (the encrypted vault at each of the last 3 unlocks). The earlier versions and the encrypted rollback copy open with the password they were made under, so they're removed when the master password changes or encryption is turned off. A `*.tmp` file exists only for the moment a save is being written. `.updaterId` is a random ID the update component makes and sends with its check.
+
+The [privacy policy](https://jamesccupps.github.io/NoteForge/privacy/) says what each file holds, how long it's kept, what the app connects to, and how to delete all of it.
 
 ## Keyboard Shortcuts
 

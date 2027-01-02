@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy: NoteForge</title>
+<meta name="description" content="What NoteForge keeps on your PC and how it's encrypted, what it connects to, and how to delete everything, backups and earlier versions included.">
+<meta name="theme-color" content="#2b2556">
+<link rel="canonical" href="https://jamesccupps.github.io/NoteForge/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="James Cupps">
+<meta property="og:title" content="NoteForge privacy policy">
+<meta property="og:description" content="What NoteForge keeps on your PC and how it's encrypted, what it connects to, and how to delete everything, backups and earlier versions included.">
+<meta property="og:url" content="https://jamesccupps.github.io/NoteForge/privacy/">
+<meta property="og:image" content="https://jamesccupps.github.io/NoteForge/images/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="NoteForge: encrypted, offline notes for Windows">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../images/icon.png">
+<link rel="apple-touch-icon" href="../images/icon.png">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "James Cupps", "item": "https://jamesccupps.github.io/" },
+    { "@type": "ListItem", "position": 2, "name": "NoteForge", "item": "https://jamesccupps.github.io/NoteForge/" },
+    { "@type": "ListItem", "position": 3, "name": "Privacy policy", "item": "https://jamesccupps.github.io/NoteForge/privacy/" }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f7f7fb; --panel: #ffffff; --text: #1c1b29; --muted: #5d5b72; --line: #e3e2ee;
+    --accent: #5b4fd6; --code: #efeef7; --hero: linear-gradient(155deg, #2b2556 0%, #14141c 100%);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121218; --panel: #1b1b24; --text: #e8e7f2; --muted: #a09eb8; --line: #2b2a38; --accent: #9d93ff; --code: #23232f; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 "Segoe UI", system-ui, -apple-system, Ubuntu, sans-serif; }
+  a { color: var(--accent); }
+  code { background: var(--code); border-radius: 4px; padding: 1px 5px; font: 14px Consolas, monospace; overflow-wrap: anywhere; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header.hero { background: var(--hero); color: #fff; padding: 28px 0 40px; }
+  .crumbs { font-size: 14px; color: #c9c4f2; margin: 0 0 22px; }
+  .crumbs a { color: #e4e1ff; }
+  .crumbs span[aria-hidden] { margin: 0 6px; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 56px; height: 56px; }
+  .brand h1 { margin: 0; font-size: 38px; font-weight: 600; letter-spacing: -0.5px; line-height: 1.1; }
+  .tagline { font-size: 20px; margin: 16px 0 22px; max-width: 760px; }
+  .date { font-size: 15px; color: #c9c4f2; margin: 0 0 22px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; border-radius: 8px; text-decoration: none; }
+  .btn.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.45); font-weight: 500; font-size: 15px; padding: 10px 16px; }
+  .btn.ghost:hover { background: rgba(255,255,255,.1); }
+  section { padding: 44px 0 8px; }
+  h2 { font-size: 26px; margin: 0 0 18px; }
+  .prose { max-width: 760px; }
+  .prose ul, .prose ol { padding-left: 22px; }
+  .prose li + li { margin-top: 8px; }
+  .toc { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-top: 36px; max-width: 760px; }
+  .toc h2 { font-size: 17px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 32px; }
+  .toc li { break-inside: avoid; margin: 2px 0; }
+  .table { overflow-x: auto; margin: 18px 0; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; }
+  tbody tr > * { border-top: 1px solid var(--line); }
+  thead th { color: var(--muted); font-size: 14px; font-weight: 600; }
+  tbody th { font-weight: 600; }
+  th small { color: var(--muted); font-weight: 400; }
+  .back { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; max-width: 760px; }
+  .back p { margin: 0; }
+  footer { color: var(--muted); font-size: 14px; padding: 40px 0 50px; border-top: 1px solid var(--line); margin-top: 44px; }
+  @media (max-width: 600px) {
+    header.hero { padding: 22px 0 28px; }
+    .brand h1 { font-size: 30px; }
+    .brand img { width: 48px; height: 48px; }
+    .tagline { font-size: 18px; }
+    .toc ol { columns: 1; }
+    table { min-width: 0; }
+    thead { display: none; }
+    tbody tr, tbody th, tbody td { display: block; }
+    tbody tr > * { border-top: 0; padding-bottom: 0; }
+    tbody tr { padding-bottom: 12px; }
+    tbody tr + tr { border-top: 1px solid var(--line); }
+    tbody td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 13px; }
+  }
+
+  /* More tools from James Cupps */
+  .jc-more-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .jc-more-grid a { display: block; text-decoration: none; background: var(--panel, var(--card, transparent)); border: 1px solid var(--line, rgba(127,127,127,.3));
+                    border-radius: 10px; padding: 14px 16px; color: var(--text, inherit); }
+  .jc-more-grid a:hover { border-color: var(--accent, currentColor); }
+  .jc-more-grid b { display: block; color: var(--accent, inherit); }
+  .jc-more-grid span { color: var(--muted, inherit); font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://jamesccupps.github.io/">James Cupps</a><span aria-hidden="true">›</span><a href="../">NoteForge</a><span aria-hidden="true">›</span><span aria-current="page">Privacy policy</span></nav>
+    <div class="brand"><img width="56" height="56" src="../images/icon.png" alt=""><h1>Privacy policy</h1></div>
+    <p class="tagline">What NoteForge keeps on your PC and how it's encrypted, what it connects to, and how to delete all of it.</p>
+    <p class="date">In effect from <time datetime="2027-01-02">January 2, 2027</time></p>
+    <div class="actions">
+      <a class="btn ghost" href="../">Back to NoteForge</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <ol>
+      <li><a href="#summary">In short</a></li>
+      <li><a href="#stored">What's kept on your PC</a></li>
+      <li><a href="#encryption">Encryption and passwords</a></li>
+      <li><a href="#connections">What the app connects to</a></li>
+      <li><a href="#copies">Copies you make</a></li>
+      <li><a href="#deleting">Deleting it, and uninstalling</a></li>
+      <li><a href="#controls">Your controls</a></li>
+      <li><a href="#website">This website and downloads</a></li>
+      <li><a href="#contact">Questions and changes</a></li>
+    </ol>
+  </nav>
+
+  <section id="summary" class="prose">
+    <h2>In short</h2>
+    <p>This policy covers NoteForge, the Windows app (installed and portable), and this website. James Cupps makes both, as a free, open-source project.</p>
+    <ul>
+      <li>Your notes, settings and passwords stay on your PC. <strong>The app sends nothing to James Cupps</strong>, and there's no server behind it.</li>
+      <li>There's no account, no cloud sync, no ads, no analytics or other telemetry, and no crash reporting.</li>
+      <li>The app connects to the internet for two things only, and never sends anything you've written: an <strong>update check</strong> with GitHub, which you can turn off, and, on some PCs, a one-time download of a <strong>spelling dictionary</strong> from Google.</li>
+      <li>Encryption is on once you set a master password. Without one, your notes are stored as plain text, except in notebooks that have a password of their own.</li>
+      <li>Nothing is sold, or shared for advertising.</li>
+    </ul>
+  </section>
+
+  <section id="stored" class="prose">
+    <h2>What's kept on your PC</h2>
+    <p>The installed app keeps its files in <code>%APPDATA%\noteforge</code>. The portable version keeps them in a folder named <code>NoteForge Data</code> beside the program. <strong>File → Open Data Folder</strong> opens it.</p>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">File</th><th scope="col">What's in it</th><th scope="col">How long</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>noteforge-data.enc</code></th><td data-label="What's in it">With a master password: your notebooks, sections, pages and pasted pictures, and the pages in Trash. Encrypted.</td><td data-label="How long">Until you delete them. A deleted page stays in Trash until you choose <strong>Delete Forever</strong> or <strong>Empty Trash</strong>.</td></tr>
+          <tr><th scope="row"><code>noteforge-data.json</code></th><td data-label="What's in it">The same without a master password. <strong>Not encrypted</strong>, except the pages of notebooks that have their own password.</td><td data-label="How long">Until you delete them. Removed when you turn encryption on.</td></tr>
+          <tr><th scope="row"><code>noteforge-data.prev-1.enc</code> to <code>prev-3.enc</code></th><td data-label="What's in it">Earlier versions: the encrypted notes as they were at each of the last three unlocks that were followed by a change. They can hold pages you've deleted since.</td><td data-label="How long">Each new one pushes out the oldest. All are deleted when you change the master password or remove encryption.</td></tr>
+          <tr><th scope="row"><code>noteforge-data.enc.pre-restore.bak</code><br><small>or <code>.json.pre-restore.bak</code></small></th><td data-label="What's in it">Your notes as they were just before you restored a backup, encrypted or not as they were then</td><td data-label="How long">Until the next restore replaces it. The encrypted one is also deleted when you change the master password or remove encryption, and the plain one when you turn encryption on.</td></tr>
+          <tr><th scope="row"><code>noteforge-hint.txt</code></th><td data-label="What's in it">Your password hint, if you wrote one. <strong>Not encrypted</strong>: it has to be readable before you unlock.</td><td data-label="How long">Until you remove encryption, or restore a backup, which brings its own hint or none</td></tr>
+          <tr><th scope="row"><code>ratelimit.json</code></th><td data-label="What's in it">How many wrong passwords were entered, and when the next try is allowed. Never the passwords.</td><td data-label="How long">Cleared by the right password</td></tr>
+          <tr><th scope="row"><code>noteforge-config.json</code>, <code>window-state.json</code></th><td data-label="What's in it">Whether to check for updates; the window's size and place</td><td data-label="How long">Until you delete them</td></tr>
+          <tr><th scope="row"><code>.updaterId</code></th><td data-label="What's in it">A random ID made by the update component. See <a href="#connections">What the app connects to</a>.</td><td data-label="How long">Until you delete it. The next update check makes a new one.</td></tr>
+          <tr><th scope="row"><code>Dictionaries</code></th><td data-label="What's in it">A spelling dictionary, if one was downloaded</td><td data-label="How long">Until you delete it</td></tr>
+          <tr><th scope="row"><code>Local Storage</code>, <code>Cache</code>, <code>Preferences</code> and similar</th><td data-label="What's in it">Working files of the browser engine the app is built on (Electron), including the theme, zoom, sidebar and auto-lock settings. Encrypted notes aren't written to them.</td><td data-label="How long">Until you delete them</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Outside that folder, a downloaded update waits in <code>%LOCALAPPDATA%\noteforge-updater</code>, and <strong>Add to Dictionary</strong> saves the word, unencrypted, in Windows' own spelling dictionary (which your other programs share) as well as in the app's folder.</p>
+  </section>
+
+  <section id="encryption" class="prose">
+    <h2>Encryption and passwords</h2>
+    <ul>
+      <li><strong>The master password</strong> is offered on the first start and is optional. With one, your notes are encrypted with AES-256-GCM before they're written to disk, under a key worked out from the password with scrypt.</li>
+      <li><strong>A notebook password</strong> encrypts that notebook's sections and pages separately. The notebook's own name isn't covered by it, so without a master password the name can be read.</li>
+      <li><strong>Passwords are never stored or sent.</strong> The app uses a password to work out the key, and then doesn't keep it. Nobody, James Cupps included, can recover or reset it. If you forget it and have no backup you can open, the notes are lost.</li>
+      <li><strong>While NoteForge is unlocked</strong>, the key and your notes are in the PC's memory, as with any open document. The key is wiped when the app locks: when you lock it, after the idle time you choose, when Windows locks or the PC sleeps, and when you quit.</li>
+      <li><strong>Turning encryption on</strong> deletes the plain file, but can't reach copies other programs made of it, such as File History, a cloud-sync folder or your own backups.</li>
+    </ul>
+  </section>
+
+  <section id="connections" class="prose">
+    <h2>What the app connects to</h2>
+    <p>Any server you connect to sees your IP address and the time. Beyond that, this is everything the app sends. None of it includes your notes, their titles, your passwords or your name.</p>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">Where</th><th scope="col">When</th><th scope="col">What it's sent</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row">GitHub<br><small>github.com</small></th>
+            <td data-label="When">About five seconds after each start, while <strong>Auto-update</strong> is on (it is by default). The installed app downloads an update only after you click <strong>Download</strong>. The portable version never downloads one: it offers to open the download page in your browser.</td>
+            <td data-label="What it's sent">A request for the list of releases and for the newest one's details, and then for the installer if you choose it. The check carries <strong>a random ID</strong> that the update component makes for your copy of the app. That component can use it to give an update to some people first; NoteForge doesn't, and James Cupps can't see it. It isn't made from your PC, your name or your notes, but it stays the same from one check to the next.</td>
+          </tr>
+          <tr>
+            <th scope="row">Google<br><small>redirector.gvt1.com</small></th>
+            <td data-label="When">Only if Windows has no spelling dictionary for your display language: then once, when the app first starts. When Windows has one, NoteForge uses it and downloads nothing.</td>
+            <td data-label="What it's sent">A request for one dictionary file, whose name shows the language. Spelling is checked on your PC; no words are sent. The browser engine does this, and the app has no switch for it yet.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>GitHub handles requests under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>, and Google under <a href="https://policies.google.com/privacy">its privacy policy</a>. Notes can't load anything from the internet: pictures are stored inside them, and a picture that points to a web address is removed.</p>
+  </section>
+
+  <section id="copies" class="prose">
+    <h2>Copies you make</h2>
+    <p>These leave the app's folder only when you choose to make them. NoteForge doesn't keep track of them, so deleting them is up to you.</p>
+    <ul>
+      <li><strong>Backups</strong> (<strong>File → Backup Encrypted Data…</strong>) are a copy of the encrypted file, saved where you choose. They open with the password you had when you made them, even after you change it. If you have a hint, you're asked whether to save it beside the backup; it isn't encrypted.</li>
+      <li><strong>Exports</strong> (HTML or text) and <strong>printouts</strong> aren't encrypted. The app warns you before it exports.</li>
+      <li><strong>Copied text</strong> goes to the Windows clipboard, where other programs can read it. If you've turned on Windows' clipboard history or sync, Windows keeps or syncs it too.</li>
+    </ul>
+  </section>
+
+  <section id="deleting" class="prose">
+    <h2>Deleting it, and uninstalling</h2>
+    <ul>
+      <li><strong>One page</strong>: delete it, then choose <strong>Delete Forever</strong> in Trash. Until three more unlocks with changes have passed, an earlier version can still hold it, encrypted. Changing the master password deletes those versions at once.</li>
+      <li><strong>Uninstalling keeps your notes</strong>, so that installing again finds them. This is also true of <code>winget uninstall</code>. The uninstaller removes the program and leaves the two folders below.</li>
+      <li><strong>Everything</strong>: quit the app and delete <code>%APPDATA%\noteforge</code> (your notes, earlier versions, hint and settings) and <code>%LOCALAPPDATA%\noteforge-updater</code> (downloaded installers). For the portable version, delete the program and the <code>NoteForge Data</code> folder beside it. Backups and exports are wherever you saved them.</li>
+    </ul>
+    <p>Deleting your notes can't be undone unless you have a backup. The README has <a href="https://github.com/jamesccupps/NoteForge#uninstall">the steps for each way of installing</a>. James Cupps holds no data from your copy of the app, so there's nothing to ask to see or delete.</p>
+  </section>
+
+  <section id="controls" class="prose">
+    <h2>Your controls</h2>
+    <ul>
+      <li><strong>Encryption</strong>: <strong>File → Settings…</strong> turns it on, changes the master password, or removes it.</li>
+      <li><strong>Auto-lock</strong>: the same window sets the idle time: 5, 15, 30 or 60 minutes.</li>
+      <li><strong>The update check</strong>: the <strong>Auto-update</strong> switch in the same window. Once it's off, the app doesn't contact GitHub from the next start on.</li>
+      <li><strong>Trash</strong>: <strong>File → Empty Trash…</strong></li>
+    </ul>
+  </section>
+
+  <section id="website" class="prose">
+    <h2>This website and downloads</h2>
+    <ul>
+      <li><strong>GitHub</strong> hosts this website and the downloads. It logs visitors' IP addresses for security, and handles them under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The front page also asks GitHub for the latest version number. What James Cupps sees there is totals, such as how many times each file was downloaded.</li>
+      <li><strong>Cloudflare Web Analytics</strong> counts visits to these pages. It sets no cookies. It's sent the page's address, the page you came from and how fast the page loaded, and James Cupps sees totals, not individual visitors. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a> applies. The app itself doesn't use it.</li>
+      <li><strong>winget</strong> and <strong>Scoop</strong> download the release from GitHub, each under its own terms.</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="prose">
+    <h2>Questions and changes</h2>
+    <p>Ask a question in a <a href="https://github.com/jamesccupps/NoteForge/issues">GitHub issue</a>, which is public. For anything private, use the repository's <a href="https://github.com/jamesccupps/NoteForge/security/advisories/new">private report form</a>, which only the maintainer sees. Never send your password or your notes.</p>
+    <p>If the app starts sending or keeping something new, this page changes with it, along with the date at the top. Every earlier version is in <a href="https://github.com/jamesccupps/NoteForge/commits/main/site/privacy/index.html">the page's history on GitHub</a>, and the app's source code is there to check it against.</p>
+  </section>
+
+  <section class="prose">
+    <div class="back">
+      <p><a href="../">Back to NoteForge</a>, or read <a href="https://github.com/jamesccupps/NoteForge#security">Security</a> in the README for how the encryption works.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="jc-more">
+    <h2 id="jc-more">More tools from James Cupps</h2>
+    <div class="jc-more-grid">
+      <a href="https://jamesccupps.github.io/PingerPlot/"><b>PingerPlot</b><span>See where on the path a connection goes wrong</span></a>
+      <a href="https://jamesccupps.github.io/NetSentinel/"><b>NetSentinel</b><span>Network monitor and intrusion detection for Windows</span></a>
+      <a href="https://jamesccupps.github.io/Light-Beam/"><b>Light Beam</b><span>A self-hosted messenger for your own devices</span></a>
+      <a href="https://jamesccupps.github.io/HW-Blackbox/"><b>HW Blackbox</b><span>Why did the PC switch off? A black box for Windows</span></a>
+      <a href="https://jamesccupps.github.io/"><b>Everything else</b><span>Every project, on one page</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">NoteForge is free and open source under the MIT license, made by <a href="https://jamesccupps.github.io/">James Cupps</a>. <a href="https://github.com/jamesccupps/NoteForge">github.com/jamesccupps/NoteForge</a></div>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f6ece1ad4b974c3dab36135a09e60ca4"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

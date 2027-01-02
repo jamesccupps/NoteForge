@@ -33,6 +33,15 @@ the signatures, then publishes the draft as the latest release. A `vX.Y.Z-signte
 and checks and publishes nothing; delete it afterwards. Never use GitHub's web Delete/Edit on a release whose tag
 two releases share: it acts on whichever one the tag resolves to.
 
+### The privacy policy
+
+`site/privacy/index.html` (2027-01-02) is the `PrivacyUrl` in the winget manifest; a winget moderator asked for one
+(policy 1.5.1). Never move it. It lists each file the app keeps and how long it lasts, what the app connects to and
+what each request carries, and what uninstalling leaves. A change to any of those changes the page and its date in
+the same commit. Two requests come from libraries, not from our code: electron-updater sends a random per-copy ID
+(`.updaterId`, header `x-user-staging-id`), and Chromium downloads a spelling dictionary from redirector.gvt1.com
+when Windows has none for the display language (run the e2e app with `--lang=fa --log-net-log=<file>` to see it).
+
 ### Rules that keep the Scoop bucket (and winget) working
 
 NoteForge is in [jamesccupps/scoop-bucket](https://github.com/jamesccupps/scoop-bucket) as `noteforge`
